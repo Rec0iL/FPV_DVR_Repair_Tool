@@ -1,0 +1,22 @@
+# Virtual Environment
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Videos
+*.mp4
+*.mov
+*.m4v
+*.dump
+
+# Compiled Binaries
+untrunc
+untrunc.exe
+
+# OS generated files
+.DS_Store
+Thumbs.db
